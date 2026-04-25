@@ -1,17 +1,21 @@
 
 <div class="container">
-   <div >
+   <div style=" background: #f4c400;
+   padding: 10px;
+   display: flex;
+   justify-content: center;
+   align-items: center;">
     <h2>Burger Queen</h2>
    </div>
     
   
-    <input type="text" placeholder="Search..." style="width: 90%; padding:10px; border-radius:10px; border:1px solid #ccc; margin-bottom:15px;">
+    <input type="text" placeholder="Search..." style="width: 90%; padding:10px; border-radius:10px; border:1px solid #ccc; margin-bottom:10px;margin-top: 10px;;">
   
     <h3>Popular Items</h3>
   
     <div class="grid">
       <div class="card" *ngFor="let item of products">
-        <!-- <img [src]="item.image" style="width:100%; border-radius:10px;"> -->
+       
         <img 
   [src]="item.image"
   style="width:100%; border-radius:10px; cursor: pointer;"
