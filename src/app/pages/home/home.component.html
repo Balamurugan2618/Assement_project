@@ -1,0 +1,60 @@
+
+<div class="container">
+   <div >
+    <h2>Burger Queen</h2>
+   </div>
+    
+  
+    <input type="text" placeholder="Search..." style="width: 90%; padding:10px; border-radius:10px; border:1px solid #ccc; margin-bottom:15px;">
+  
+    <h3>Popular Items</h3>
+  
+    <div class="grid">
+      <div class="card" *ngFor="let item of products">
+        <!-- <img [src]="item.image" style="width:100%; border-radius:10px;"> -->
+        <img 
+  [src]="item.image"
+  style="width:100%; border-radius:10px; cursor: pointer;"
+  (click)="goToProduct(item)"
+  [title]="item.name + ' - ₹' + item.price"
+/>
+        <h4>{{item.name}}</h4>
+        <p>₹{{item.price}}</p>
+        <button class="btn" (click)="addToCart(item)">Add to Cart</button>
+      </div>
+    </div>
+
+    <h3>Special Items</h3>
+  
+    <div class="grid">
+      <div class="card" *ngFor="let item of specialItems">
+        <img 
+  [src]="item.image"
+  style="width:100%; border-radius:10px; cursor: pointer;"
+  (click)="goToProduct(item)"
+  [title]="item.name + ' - ₹' + item.price"
+/>
+        <h4>{{item.name}}</h4>
+        <p>₹{{item.price}}</p>
+        <button class="btn" (click)="addToCart(item)">Add to Cart</button>
+      </div>
+    </div>
+
+
+    <h3>New Arival item</h3>
+  
+    <div class="grid">
+      <div class="card" *ngFor="let item of newArrivals">
+        <img 
+        [src]="item.image"
+        style="width:100%; border-radius:10px; cursor: pointer;"
+        (click)="goToProduct(item)"
+        [title]="item.name + ' - ₹' + item.price"
+      />
+        <h4>{{item.name}}</h4>
+        <p>₹{{item.price}}</p>
+        <button class="btn" (click)="addToCart(item)">Add to Cart</button>
+      </div>
+    </div>
+  
+  </div>

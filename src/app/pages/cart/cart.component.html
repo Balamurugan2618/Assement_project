@@ -1,0 +1,67 @@
+<!-- <p>cart works!</p>
+
+<h2>Cart</h2>
+
+<div *ngFor="let item of cartService.cart">
+  <h3>{{item.name}}</h3>
+  <p>₹{{item.price}}</p>
+
+  <button (click)="cartService.updateQuantity(item, -1)">-</button>
+  {{item.quantity}}
+  <button (click)="cartService.updateQuantity(item, 1)">+</button>
+
+  <button (click)="cartService.remove(item)">Remove</button>
+</div>
+
+<h3>Subtotal: ₹{{cartService.getSubtotal()}}</h3> -->
+<!-- 
+<button (click)="buyNow()">Buy Now</button> -->
+
+<div class="container">
+
+    <h2>Cart</h2>
+  
+    <div *ngFor="let item of cartService.cart" class="card flex" style="margin-bottom:10px;">
+  
+      <img [src]="item.image" width="60" style="border-radius:10px;">
+  
+      <div style="flex:1; margin-left:10px;">
+        <h4>{{item.name}}</h4>
+        <p>₹{{item.price}}</p>
+      </div>
+  
+      <div>
+        <button class="btn" (click)="cartService.updateQuantity(item,-1)">-</button>
+        {{item.quantity}}
+        <button class="btn" (click)="cartService.updateQuantity(item,1)">+</button>
+      </div>
+  
+    </div>
+  
+    <!-- PRICE SUMMARY -->
+    <div class="card">
+  
+      <div class="flex">
+        <span>Subtotal</span>
+        <span>₹{{cartService.getSubtotal()}}</span>
+      </div>
+  
+      <div class="flex">
+        <span>Discount</span>
+        <span>₹50</span>
+      </div>
+  
+      <hr>
+  
+      <div class="flex">
+        <b>Total</b>
+        <b>₹{{cartService.getSubtotal() - 50}}</b>
+      </div>
+  
+    </div>
+  
+    <button class="btn" style="width:100%; margin-top:15px;" (click)="buyNow()">
+      Buy Now
+    </button>
+  
+  </div>

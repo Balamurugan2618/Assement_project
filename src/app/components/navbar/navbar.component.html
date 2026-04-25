@@ -1,0 +1,18 @@
+
+<div class="bottom-nav">
+
+    <a routerLink="/" routerLinkActive="active">🏠</a>
+    <a routerLink="/" routerLinkActive="active">📂</a>
+    <a routerLink="/" routerLinkActive="active">⏱️</a>
+  
+    <!-- CART WITH COUNT -->
+    <a routerLink="/cart" routerLinkActive="active" style="position: relative;">
+      🛒
+      <span class="cart-badge">
+        {{ cartService.getTotalItems() }}
+      </span>
+    </a>
+  
+    <a routerLink="/" routerLinkActive="active">👤</a>
+  
+  </div>

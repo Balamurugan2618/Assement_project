@@ -1,1 +1,56 @@
 /* You can add global styles to this file, and also import other style files */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+  }
+  
+  .container {
+    padding: 16px;
+  }
+  
+  .card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+  
+  .yellow {
+    background: #ffcc00;
+  }
+  
+  .btn {
+    background: #ffcc00;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  
+  .flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .container {
+    max-width: 400px;
+    margin: auto;
+    background: #fff;
+    min-height: 100vh;
+  }
+  .app-container {
+    max-width: 400px;
+    margin: auto;
+    background: #fff;
+    min-height: 100vh;
+    padding-bottom: 70px; /* ✅ IMPORTANT */
+  }
